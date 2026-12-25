@@ -25,8 +25,8 @@ This repository contains the full project report ([`Online_Shopping_Product_Sour
 | No. | Full Name | Student ID |
 | --- | --- | --- |
 | 1 | OLIYAD CHALA | UGE/38485/17 |
-| 2 | YOSEF TADELE | — |
-| 3 | DAUD GENA | — |
+| 2 | YOSEF TADELE | UGE/38494/17 |
+| 3 | DAWUD GENNA | UGE/38472/17 |
 
 ---
 
